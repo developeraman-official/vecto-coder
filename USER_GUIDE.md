@@ -70,7 +70,7 @@ Open **Preferences: Open Settings (UI)** and search for `Vecto Coder`.
 
 | Setting | Default | Purpose |
 | --- | --- | --- |
-| `vectoCoder.checkForUpdates` | `true` | Check the installed release channel for updates. Installation requires confirmation. |
+| `vectoCoder.checkForUpdates` | `true` | Check automatically for updates to the installed release channel. Toggle **Settings → Updates → Automatic update checks**; manual checks remain available. Installation requires confirmation. |
 | `vectoCoder.networkAccess` | `allow` | Allow or block public website fetching. |
 | `vectoCoder.terminalPolicy` | `ask` | Require in-chat command approval, or disable terminal execution. |
 | `vectoCoder.diagnostics.enabled` | `false` | Write redacted lifecycle events to the Vecto Coder Diagnostics output channel. |
@@ -106,7 +106,7 @@ Check that `vectoCoder.terminalPolicy` is not `deny`. Commands still require an 
 
 ### An update is not offered
 
-Confirm `vectoCoder.checkForUpdates` is enabled and that the installed stable, beta, or test channel has a matching release manifest. Run **Vecto Coder: Check for Updates** to check manually. Updates are channel-specific and require confirmation before installation.
+Enable **Settings → Updates → Automatic update checks** (or `vectoCoder.checkForUpdates`) and confirm that the installed stable, beta, or test channel has a matching release manifest. Automatic checks can be disabled without disabling **Vecto Coder: Check for Updates**. Updates are channel-specific and require confirmation before installation.
 
 ### Diagnostics
 
