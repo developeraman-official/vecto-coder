@@ -1,7 +1,7 @@
 {
   "channel": "beta",
   "extensionId": "developeraman.vecto-coder-beta",
-  "version": "1.3.1",
-  "file": "vecto-coder-beta-1.3.1.vsix",
-  "sha256": "38679a7c029eeb56fcecdf284b1194e66f544a0a7c70d39cb0d7f5a3f24a6494"
+  "version": "1.3.2",
+  "file": "vecto-coder-beta-1.3.2.vsix",
+  "sha256": "b4545896957a0cb1d77e9d98550b7f819b75bf53bea862a6a67eb9ea1386e481"
 }
